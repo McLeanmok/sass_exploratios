@@ -1,0 +1,26 @@
+$colors: (
+    'primary': #ff0000,
+    'secondary': #00ff00,
+    'background': #0000ff,
+    'text': #333333,
+    'border': #999999,
+    'white': #ffffff,
+    'black': #000000,
+    'red': #ff0000,
+    'green': #00ff00,
+    'blue': #0000ff
+);
+$secondary-colors: (
+    "pink": #92828D,
+    "purple": #6A4C93,
+    "indigo": #3F51B5,
+    "baby-blue": #2196F3
+);
+@each $name, $value in $colors{
+    .clr-#{$name} {
+    color: $value;
+    }
+    .bg-#{$name} {
+        background-color: $value;
+    }
+}

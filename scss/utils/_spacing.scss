@@ -1,0 +1,41 @@
+$site-spacing: (
+    "100": 1rem,
+    "150": 1.5rem,
+    "200": 2rem,
+    "250": 2.5rem,
+    "300": 3rem,
+    "350": 3.5rem,
+    "400": 4rem,
+    "450": 4.5rem,
+    "500": 5rem,
+    "550": 5.5rem,
+    "600": 6rem,
+    "650": 6.5rem,
+    "700": 7rem,
+    "750": 7.5rem,
+    "800": 8rem,
+    "850": 8.5rem,
+    "900": 9rem,
+    "950": 9.5rem,
+);
+
+@each $label, $size in $site-spacing {
+    .p-#{$label} {padding: $size;}
+    .px-#{$label} {padding-inline: $size;}
+    .py-#{$label} {padding-block: $size;}
+    .pt-#{$label} {padding-top: $size;}
+    .pr-#{$label} {padding-right: $size;}
+    .pb-#{$label} {padding-bottom: $size;}
+    .pl-#{$label} {padding-left: $size;}
+    .m-#{$label} {margin: $size;}
+    .mx-#{$label} {margin-inline: $size;}
+    .my-#{$label} {margin-block: $size;}
+    .mt-#{$label} {margin-top: $size;}
+    .mr-#{$label} {margin-right: $size;}
+    .mb-#{$label} {margin-bottom: $size;}
+    .ml-#{$label} {margin-left: $size;}
+
+    .gp-#{$label} {
+        gap: $size;
+    }
+}

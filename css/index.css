@@ -1,0 +1,1159 @@
+.clr-primary {
+  color: #ff0000;
+}
+
+.bg-primary {
+  background-color: #ff0000;
+}
+
+.clr-secondary {
+  color: #00ff00;
+}
+
+.bg-secondary {
+  background-color: #00ff00;
+}
+
+.clr-background {
+  color: #0000ff;
+}
+
+.bg-background {
+  background-color: #0000ff;
+}
+
+.clr-text {
+  color: #333333;
+}
+
+.bg-text {
+  background-color: #333333;
+}
+
+.clr-border {
+  color: #999999;
+}
+
+.bg-border {
+  background-color: #999999;
+}
+
+.clr-white {
+  color: #ffffff;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.clr-black {
+  color: #000000;
+}
+
+.bg-black {
+  background-color: #000000;
+}
+
+.clr-red {
+  color: #ff0000;
+}
+
+.bg-red {
+  background-color: #ff0000;
+}
+
+.clr-green {
+  color: #00ff00;
+}
+
+.bg-green {
+  background-color: #00ff00;
+}
+
+.clr-blue {
+  color: #0000ff;
+}
+
+.bg-blue {
+  background-color: #0000ff;
+}
+
+.p-100 {
+  padding: 1rem;
+}
+
+.px-100 {
+  padding-inline: 1rem;
+}
+
+.py-100 {
+  padding-block: 1rem;
+}
+
+.pt-100 {
+  padding-top: 1rem;
+}
+
+.pr-100 {
+  padding-right: 1rem;
+}
+
+.pb-100 {
+  padding-bottom: 1rem;
+}
+
+.pl-100 {
+  padding-left: 1rem;
+}
+
+.m-100 {
+  margin: 1rem;
+}
+
+.mx-100 {
+  margin-inline: 1rem;
+}
+
+.my-100 {
+  margin-block: 1rem;
+}
+
+.mt-100 {
+  margin-top: 1rem;
+}
+
+.mr-100 {
+  margin-right: 1rem;
+}
+
+.mb-100 {
+  margin-bottom: 1rem;
+}
+
+.ml-100 {
+  margin-left: 1rem;
+}
+
+.gp-100 {
+  gap: 1rem;
+}
+
+.p-150 {
+  padding: 1.5rem;
+}
+
+.px-150 {
+  padding-inline: 1.5rem;
+}
+
+.py-150 {
+  padding-block: 1.5rem;
+}
+
+.pt-150 {
+  padding-top: 1.5rem;
+}
+
+.pr-150 {
+  padding-right: 1.5rem;
+}
+
+.pb-150 {
+  padding-bottom: 1.5rem;
+}
+
+.pl-150 {
+  padding-left: 1.5rem;
+}
+
+.m-150 {
+  margin: 1.5rem;
+}
+
+.mx-150 {
+  margin-inline: 1.5rem;
+}
+
+.my-150 {
+  margin-block: 1.5rem;
+}
+
+.mt-150 {
+  margin-top: 1.5rem;
+}
+
+.mr-150 {
+  margin-right: 1.5rem;
+}
+
+.mb-150 {
+  margin-bottom: 1.5rem;
+}
+
+.ml-150 {
+  margin-left: 1.5rem;
+}
+
+.gp-150 {
+  gap: 1.5rem;
+}
+
+.p-200 {
+  padding: 2rem;
+}
+
+.px-200 {
+  padding-inline: 2rem;
+}
+
+.py-200 {
+  padding-block: 2rem;
+}
+
+.pt-200 {
+  padding-top: 2rem;
+}
+
+.pr-200 {
+  padding-right: 2rem;
+}
+
+.pb-200 {
+  padding-bottom: 2rem;
+}
+
+.pl-200 {
+  padding-left: 2rem;
+}
+
+.m-200 {
+  margin: 2rem;
+}
+
+.mx-200 {
+  margin-inline: 2rem;
+}
+
+.my-200 {
+  margin-block: 2rem;
+}
+
+.mt-200 {
+  margin-top: 2rem;
+}
+
+.mr-200 {
+  margin-right: 2rem;
+}
+
+.mb-200 {
+  margin-bottom: 2rem;
+}
+
+.ml-200 {
+  margin-left: 2rem;
+}
+
+.gp-200 {
+  gap: 2rem;
+}
+
+.p-250 {
+  padding: 2.5rem;
+}
+
+.px-250 {
+  padding-inline: 2.5rem;
+}
+
+.py-250 {
+  padding-block: 2.5rem;
+}
+
+.pt-250 {
+  padding-top: 2.5rem;
+}
+
+.pr-250 {
+  padding-right: 2.5rem;
+}
+
+.pb-250 {
+  padding-bottom: 2.5rem;
+}
+
+.pl-250 {
+  padding-left: 2.5rem;
+}
+
+.m-250 {
+  margin: 2.5rem;
+}
+
+.mx-250 {
+  margin-inline: 2.5rem;
+}
+
+.my-250 {
+  margin-block: 2.5rem;
+}
+
+.mt-250 {
+  margin-top: 2.5rem;
+}
+
+.mr-250 {
+  margin-right: 2.5rem;
+}
+
+.mb-250 {
+  margin-bottom: 2.5rem;
+}
+
+.ml-250 {
+  margin-left: 2.5rem;
+}
+
+.gp-250 {
+  gap: 2.5rem;
+}
+
+.p-300 {
+  padding: 3rem;
+}
+
+.px-300 {
+  padding-inline: 3rem;
+}
+
+.py-300 {
+  padding-block: 3rem;
+}
+
+.pt-300 {
+  padding-top: 3rem;
+}
+
+.pr-300 {
+  padding-right: 3rem;
+}
+
+.pb-300 {
+  padding-bottom: 3rem;
+}
+
+.pl-300 {
+  padding-left: 3rem;
+}
+
+.m-300 {
+  margin: 3rem;
+}
+
+.mx-300 {
+  margin-inline: 3rem;
+}
+
+.my-300 {
+  margin-block: 3rem;
+}
+
+.mt-300 {
+  margin-top: 3rem;
+}
+
+.mr-300 {
+  margin-right: 3rem;
+}
+
+.mb-300 {
+  margin-bottom: 3rem;
+}
+
+.ml-300 {
+  margin-left: 3rem;
+}
+
+.gp-300 {
+  gap: 3rem;
+}
+
+.p-350 {
+  padding: 3.5rem;
+}
+
+.px-350 {
+  padding-inline: 3.5rem;
+}
+
+.py-350 {
+  padding-block: 3.5rem;
+}
+
+.pt-350 {
+  padding-top: 3.5rem;
+}
+
+.pr-350 {
+  padding-right: 3.5rem;
+}
+
+.pb-350 {
+  padding-bottom: 3.5rem;
+}
+
+.pl-350 {
+  padding-left: 3.5rem;
+}
+
+.m-350 {
+  margin: 3.5rem;
+}
+
+.mx-350 {
+  margin-inline: 3.5rem;
+}
+
+.my-350 {
+  margin-block: 3.5rem;
+}
+
+.mt-350 {
+  margin-top: 3.5rem;
+}
+
+.mr-350 {
+  margin-right: 3.5rem;
+}
+
+.mb-350 {
+  margin-bottom: 3.5rem;
+}
+
+.ml-350 {
+  margin-left: 3.5rem;
+}
+
+.gp-350 {
+  gap: 3.5rem;
+}
+
+.p-400 {
+  padding: 4rem;
+}
+
+.px-400 {
+  padding-inline: 4rem;
+}
+
+.py-400 {
+  padding-block: 4rem;
+}
+
+.pt-400 {
+  padding-top: 4rem;
+}
+
+.pr-400 {
+  padding-right: 4rem;
+}
+
+.pb-400 {
+  padding-bottom: 4rem;
+}
+
+.pl-400 {
+  padding-left: 4rem;
+}
+
+.m-400 {
+  margin: 4rem;
+}
+
+.mx-400 {
+  margin-inline: 4rem;
+}
+
+.my-400 {
+  margin-block: 4rem;
+}
+
+.mt-400 {
+  margin-top: 4rem;
+}
+
+.mr-400 {
+  margin-right: 4rem;
+}
+
+.mb-400 {
+  margin-bottom: 4rem;
+}
+
+.ml-400 {
+  margin-left: 4rem;
+}
+
+.gp-400 {
+  gap: 4rem;
+}
+
+.p-450 {
+  padding: 4.5rem;
+}
+
+.px-450 {
+  padding-inline: 4.5rem;
+}
+
+.py-450 {
+  padding-block: 4.5rem;
+}
+
+.pt-450 {
+  padding-top: 4.5rem;
+}
+
+.pr-450 {
+  padding-right: 4.5rem;
+}
+
+.pb-450 {
+  padding-bottom: 4.5rem;
+}
+
+.pl-450 {
+  padding-left: 4.5rem;
+}
+
+.m-450 {
+  margin: 4.5rem;
+}
+
+.mx-450 {
+  margin-inline: 4.5rem;
+}
+
+.my-450 {
+  margin-block: 4.5rem;
+}
+
+.mt-450 {
+  margin-top: 4.5rem;
+}
+
+.mr-450 {
+  margin-right: 4.5rem;
+}
+
+.mb-450 {
+  margin-bottom: 4.5rem;
+}
+
+.ml-450 {
+  margin-left: 4.5rem;
+}
+
+.gp-450 {
+  gap: 4.5rem;
+}
+
+.p-500 {
+  padding: 5rem;
+}
+
+.px-500 {
+  padding-inline: 5rem;
+}
+
+.py-500 {
+  padding-block: 5rem;
+}
+
+.pt-500 {
+  padding-top: 5rem;
+}
+
+.pr-500 {
+  padding-right: 5rem;
+}
+
+.pb-500 {
+  padding-bottom: 5rem;
+}
+
+.pl-500 {
+  padding-left: 5rem;
+}
+
+.m-500 {
+  margin: 5rem;
+}
+
+.mx-500 {
+  margin-inline: 5rem;
+}
+
+.my-500 {
+  margin-block: 5rem;
+}
+
+.mt-500 {
+  margin-top: 5rem;
+}
+
+.mr-500 {
+  margin-right: 5rem;
+}
+
+.mb-500 {
+  margin-bottom: 5rem;
+}
+
+.ml-500 {
+  margin-left: 5rem;
+}
+
+.gp-500 {
+  gap: 5rem;
+}
+
+.p-550 {
+  padding: 5.5rem;
+}
+
+.px-550 {
+  padding-inline: 5.5rem;
+}
+
+.py-550 {
+  padding-block: 5.5rem;
+}
+
+.pt-550 {
+  padding-top: 5.5rem;
+}
+
+.pr-550 {
+  padding-right: 5.5rem;
+}
+
+.pb-550 {
+  padding-bottom: 5.5rem;
+}
+
+.pl-550 {
+  padding-left: 5.5rem;
+}
+
+.m-550 {
+  margin: 5.5rem;
+}
+
+.mx-550 {
+  margin-inline: 5.5rem;
+}
+
+.my-550 {
+  margin-block: 5.5rem;
+}
+
+.mt-550 {
+  margin-top: 5.5rem;
+}
+
+.mr-550 {
+  margin-right: 5.5rem;
+}
+
+.mb-550 {
+  margin-bottom: 5.5rem;
+}
+
+.ml-550 {
+  margin-left: 5.5rem;
+}
+
+.gp-550 {
+  gap: 5.5rem;
+}
+
+.p-600 {
+  padding: 6rem;
+}
+
+.px-600 {
+  padding-inline: 6rem;
+}
+
+.py-600 {
+  padding-block: 6rem;
+}
+
+.pt-600 {
+  padding-top: 6rem;
+}
+
+.pr-600 {
+  padding-right: 6rem;
+}
+
+.pb-600 {
+  padding-bottom: 6rem;
+}
+
+.pl-600 {
+  padding-left: 6rem;
+}
+
+.m-600 {
+  margin: 6rem;
+}
+
+.mx-600 {
+  margin-inline: 6rem;
+}
+
+.my-600 {
+  margin-block: 6rem;
+}
+
+.mt-600 {
+  margin-top: 6rem;
+}
+
+.mr-600 {
+  margin-right: 6rem;
+}
+
+.mb-600 {
+  margin-bottom: 6rem;
+}
+
+.ml-600 {
+  margin-left: 6rem;
+}
+
+.gp-600 {
+  gap: 6rem;
+}
+
+.p-650 {
+  padding: 6.5rem;
+}
+
+.px-650 {
+  padding-inline: 6.5rem;
+}
+
+.py-650 {
+  padding-block: 6.5rem;
+}
+
+.pt-650 {
+  padding-top: 6.5rem;
+}
+
+.pr-650 {
+  padding-right: 6.5rem;
+}
+
+.pb-650 {
+  padding-bottom: 6.5rem;
+}
+
+.pl-650 {
+  padding-left: 6.5rem;
+}
+
+.m-650 {
+  margin: 6.5rem;
+}
+
+.mx-650 {
+  margin-inline: 6.5rem;
+}
+
+.my-650 {
+  margin-block: 6.5rem;
+}
+
+.mt-650 {
+  margin-top: 6.5rem;
+}
+
+.mr-650 {
+  margin-right: 6.5rem;
+}
+
+.mb-650 {
+  margin-bottom: 6.5rem;
+}
+
+.ml-650 {
+  margin-left: 6.5rem;
+}
+
+.gp-650 {
+  gap: 6.5rem;
+}
+
+.p-700 {
+  padding: 7rem;
+}
+
+.px-700 {
+  padding-inline: 7rem;
+}
+
+.py-700 {
+  padding-block: 7rem;
+}
+
+.pt-700 {
+  padding-top: 7rem;
+}
+
+.pr-700 {
+  padding-right: 7rem;
+}
+
+.pb-700 {
+  padding-bottom: 7rem;
+}
+
+.pl-700 {
+  padding-left: 7rem;
+}
+
+.m-700 {
+  margin: 7rem;
+}
+
+.mx-700 {
+  margin-inline: 7rem;
+}
+
+.my-700 {
+  margin-block: 7rem;
+}
+
+.mt-700 {
+  margin-top: 7rem;
+}
+
+.mr-700 {
+  margin-right: 7rem;
+}
+
+.mb-700 {
+  margin-bottom: 7rem;
+}
+
+.ml-700 {
+  margin-left: 7rem;
+}
+
+.gp-700 {
+  gap: 7rem;
+}
+
+.p-750 {
+  padding: 7.5rem;
+}
+
+.px-750 {
+  padding-inline: 7.5rem;
+}
+
+.py-750 {
+  padding-block: 7.5rem;
+}
+
+.pt-750 {
+  padding-top: 7.5rem;
+}
+
+.pr-750 {
+  padding-right: 7.5rem;
+}
+
+.pb-750 {
+  padding-bottom: 7.5rem;
+}
+
+.pl-750 {
+  padding-left: 7.5rem;
+}
+
+.m-750 {
+  margin: 7.5rem;
+}
+
+.mx-750 {
+  margin-inline: 7.5rem;
+}
+
+.my-750 {
+  margin-block: 7.5rem;
+}
+
+.mt-750 {
+  margin-top: 7.5rem;
+}
+
+.mr-750 {
+  margin-right: 7.5rem;
+}
+
+.mb-750 {
+  margin-bottom: 7.5rem;
+}
+
+.ml-750 {
+  margin-left: 7.5rem;
+}
+
+.gp-750 {
+  gap: 7.5rem;
+}
+
+.p-800 {
+  padding: 8rem;
+}
+
+.px-800 {
+  padding-inline: 8rem;
+}
+
+.py-800 {
+  padding-block: 8rem;
+}
+
+.pt-800 {
+  padding-top: 8rem;
+}
+
+.pr-800 {
+  padding-right: 8rem;
+}
+
+.pb-800 {
+  padding-bottom: 8rem;
+}
+
+.pl-800 {
+  padding-left: 8rem;
+}
+
+.m-800 {
+  margin: 8rem;
+}
+
+.mx-800 {
+  margin-inline: 8rem;
+}
+
+.my-800 {
+  margin-block: 8rem;
+}
+
+.mt-800 {
+  margin-top: 8rem;
+}
+
+.mr-800 {
+  margin-right: 8rem;
+}
+
+.mb-800 {
+  margin-bottom: 8rem;
+}
+
+.ml-800 {
+  margin-left: 8rem;
+}
+
+.gp-800 {
+  gap: 8rem;
+}
+
+.p-850 {
+  padding: 8.5rem;
+}
+
+.px-850 {
+  padding-inline: 8.5rem;
+}
+
+.py-850 {
+  padding-block: 8.5rem;
+}
+
+.pt-850 {
+  padding-top: 8.5rem;
+}
+
+.pr-850 {
+  padding-right: 8.5rem;
+}
+
+.pb-850 {
+  padding-bottom: 8.5rem;
+}
+
+.pl-850 {
+  padding-left: 8.5rem;
+}
+
+.m-850 {
+  margin: 8.5rem;
+}
+
+.mx-850 {
+  margin-inline: 8.5rem;
+}
+
+.my-850 {
+  margin-block: 8.5rem;
+}
+
+.mt-850 {
+  margin-top: 8.5rem;
+}
+
+.mr-850 {
+  margin-right: 8.5rem;
+}
+
+.mb-850 {
+  margin-bottom: 8.5rem;
+}
+
+.ml-850 {
+  margin-left: 8.5rem;
+}
+
+.gp-850 {
+  gap: 8.5rem;
+}
+
+.p-900 {
+  padding: 9rem;
+}
+
+.px-900 {
+  padding-inline: 9rem;
+}
+
+.py-900 {
+  padding-block: 9rem;
+}
+
+.pt-900 {
+  padding-top: 9rem;
+}
+
+.pr-900 {
+  padding-right: 9rem;
+}
+
+.pb-900 {
+  padding-bottom: 9rem;
+}
+
+.pl-900 {
+  padding-left: 9rem;
+}
+
+.m-900 {
+  margin: 9rem;
+}
+
+.mx-900 {
+  margin-inline: 9rem;
+}
+
+.my-900 {
+  margin-block: 9rem;
+}
+
+.mt-900 {
+  margin-top: 9rem;
+}
+
+.mr-900 {
+  margin-right: 9rem;
+}
+
+.mb-900 {
+  margin-bottom: 9rem;
+}
+
+.ml-900 {
+  margin-left: 9rem;
+}
+
+.gp-900 {
+  gap: 9rem;
+}
+
+.p-950 {
+  padding: 9.5rem;
+}
+
+.px-950 {
+  padding-inline: 9.5rem;
+}
+
+.py-950 {
+  padding-block: 9.5rem;
+}
+
+.pt-950 {
+  padding-top: 9.5rem;
+}
+
+.pr-950 {
+  padding-right: 9.5rem;
+}
+
+.pb-950 {
+  padding-bottom: 9.5rem;
+}
+
+.pl-950 {
+  padding-left: 9.5rem;
+}
+
+.m-950 {
+  margin: 9.5rem;
+}
+
+.mx-950 {
+  margin-inline: 9.5rem;
+}
+
+.my-950 {
+  margin-block: 9.5rem;
+}
+
+.mt-950 {
+  margin-top: 9.5rem;
+}
+
+.mr-950 {
+  margin-right: 9.5rem;
+}
+
+.mb-950 {
+  margin-bottom: 9.5rem;
+}
+
+.ml-950 {
+  margin-left: 9.5rem;
+}
+
+.gp-950 {
+  gap: 9.5rem;
+}/*# sourceMappingURL=index.css.map */
